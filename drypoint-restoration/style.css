@@ -277,3 +277,9 @@ body{font-size:16px}
 .reveal,.hero h1 span,.lede,.hero-cta,.dispatch{opacity:1!important;transform:none!important}
 }
 .rdot{font-style:normal}
+
+/* Keep the menu tap target full size on narrow phones. */
+@media (max-width: 360px) {
+  .nav-in { gap: 8px; }
+  .nav-in > .burger { flex: 0 0 46px; }
+}
