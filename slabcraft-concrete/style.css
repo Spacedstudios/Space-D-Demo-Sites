@@ -257,3 +257,9 @@ body{font-size:16px}
 *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 .reveal{opacity:1!important;transform:none!important}
 }
+
+/* Keep the menu tap target full size on narrow phones. */
+@media (max-width: 360px) {
+  .nav-in { gap: 8px; }
+  .nav-in > .burger { flex: 0 0 46px; }
+}
